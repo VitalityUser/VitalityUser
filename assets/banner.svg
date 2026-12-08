@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Shreyansh VitalityUser Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0816" />
+      <stop offset="50%" stop-color="#17102b" />
+      <stop offset="100%" stop-color="#0e0a1c" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="82%" cy="24%" r="28%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0e0a1c" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="46%" r="45%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0e0a1c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="cityNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1136" />
+      <stop offset="100%" stop-color="#0d081a" />
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="896" height="236" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Sky background -->
+    <rect width="900" height="240" fill="url(#bgGrad)" />
+    <rect width="900" height="240" fill="url(#centerGlow)" />
+    <rect width="900" height="240" fill="url(#moonGlow)" />
+
+    <!-- Pixel stars -->
+    <g fill="#ddd6fe" opacity="0.7">
+      <rect x="48" y="26" width="3" height="3" />
+      <rect x="115" y="44" width="2" height="2" />
+      <rect x="172" y="22" width="3" height="3" />
+      <rect x="240" y="38" width="2" height="2" />
+      <rect x="305" y="18" width="2" height="2" />
+      <rect x="595" y="20" width="3" height="3" />
+      <rect x="648" y="34" width="2" height="2" />
+      <rect x="708" y="19" width="2" height="2" />
+      <rect x="822" y="28" width="3" height="3" />
+      <rect x="854" y="64" width="2" height="2" />
+      <rect x="76" y="74" width="2" height="2" />
+      <rect x="148" y="96" width="2" height="2" />
+      <rect x="742" y="92" width="2" height="2" />
+    </g>
+
+    <!-- Pixel Moon -->
+    <g transform="translate(736, 44)">
+      <circle cx="0" cy="0" r="24" fill="#d8b4fe" opacity="0.22" />
+      <circle cx="0" cy="0" r="16" fill="#e9d5ff" opacity="0.9" />
+      <circle cx="-6" cy="-4" r="14" fill="#17102b" />
+    </g>
+
+    <!-- Distant city silhouette -->
+    <path d="M0,240 L0,188 L26,188 L26,174 L58,174 L58,194 L82,194 L82,162 L114,162 L114,186 L142,186 L142,168 L178,168 L178,190 L214,190 L214,178 L250,178 L250,196 L296,196 L296,182 L338,182 L338,200 L562,200 L562,182 L606,182 L606,195 L650,195 L650,174 L686,174 L686,188 L722,188 L722,158 L758,158 L758,184 L792,184 L792,166 L830,166 L830,190 L862,190 L862,172 L900,172 L900,240 Z" fill="#2e1d54" opacity="0.65" />
+
+    <!-- Foreground city silhouette -->
+    <path d="M0,240 L0,204 L20,204 L20,186 L46,186 L46,208 L68,208 L68,176 L96,176 L96,202 L126,202 L126,188 L156,188 L156,210 L190,210 L190,196 L228,196 L228,214 L672,214 L672,194 L710,194 L710,208 L740,208 L740,178 L774,178 L774,202 L808,202 L808,182 L844,182 L844,206 L874,206 L874,190 L900,190 L900,240 Z" fill="url(#cityNear)" />
+
+    <!-- Lit city windows -->
+    <g fill="#c084fc" opacity="0.65">
+      <rect x="28" y="194" width="4" height="4" />
+      <rect x="36" y="194" width="4" height="4" />
+      <rect x="28" y="204" width="4" height="4" />
+      <rect x="76" y="184" width="4" height="4" />
+      <rect x="84" y="184" width="4" height="4" />
+      <rect x="76" y="194" width="4" height="4" />
+      <rect x="134" y="196" width="4" height="4" />
+      <rect x="142" y="196" width="4" height="4" />
+      <rect x="748" y="186" width="4" height="4" />
+      <rect x="758" y="186" width="4" height="4" />
+      <rect x="748" y="196" width="4" height="4" />
+      <rect x="816" y="190" width="4" height="4" />
+      <rect x="826" y="190" width="4" height="4" />
+      <rect x="816" y="200" width="4" height="4" />
+    </g>
+
+    <!-- Subtle scanlines -->
+    <rect x="0" y="160" width="900" height="1" fill="#a78bfa" opacity="0.08" />
+    <rect x="0" y="192" width="900" height="1" fill="#a78bfa" opacity="0.06" />
+
+    <!-- Terminal prompt -->
+    <text x="260" y="54" fill="#a78bfa" font-family="'Consolas', 'Courier New', monospace" font-size="13" letter-spacing="0.8">&gt; hello_world();</text>
+
+    <!-- Main Name Header with left accent bar -->
+    <rect x="242" y="68" width="4" height="32" rx="2" fill="url(#accentBar)" />
+    <text x="258" y="93" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800" letter-spacing="1.6">SHREYANSH</text>
+    <text x="454" y="93" fill="#a78bfa" font-family="'Consolas', 'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="1.2">/ VITALITYUSER</text>
+
+    <!-- Subtitle -->
+    <text x="450" y="117" text-anchor="middle" fill="#c4b5fd" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">DEVELOPER &amp; UI DIRECTOR  ·  @VITALITY_USER</text>
+
+    <!-- Capability Row (4 pills) -->
+    <g transform="translate(152, 134)">
+      <rect x="0" y="0" width="140" height="24" rx="5" fill="#1e1638" stroke="#4c3575" stroke-width="1" />
+      <text x="70" y="16" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">&lt;/&gt; Windows Systems</text>
+
+      <rect x="150" y="0" width="144" height="24" rx="5" fill="#1e1638" stroke="#4c3575" stroke-width="1" />
+      <text x="222" y="16" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">Android &amp; Compose</text>
+
+      <rect x="304" y="0" width="142" height="24" rx="5" fill="#1e1638" stroke="#4c3575" stroke-width="1" />
+      <text x="375" y="16" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">Low-Latency Net</text>
+
+      <rect x="456" y="0" width="140" height="24" rx="5" fill="#1e1638" stroke="#4c3575" stroke-width="1" />
+      <text x="526" y="16" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">UI Art Direction</text>
+    </g>
+
+    <!-- Tech Tag Row (5 chips) -->
+    <g transform="translate(263, 169)">
+      <rect x="0" y="0" width="52" height="20" rx="4" fill="#140f26" stroke="#3b2d63" stroke-width="1" />
+      <text x="26" y="13.5" text-anchor="middle" fill="#d8b4fe" font-family="'Consolas', monospace" font-size="10.5" font-weight="700">C#</text>
+
+      <rect x="62" y="0" width="68" height="20" rx="4" fill="#140f26" stroke="#3b2d63" stroke-width="1" />
+      <text x="96" y="13.5" text-anchor="middle" fill="#d8b4fe" font-family="'Consolas', monospace" font-size="10.5" font-weight="700">Kotlin</text>
+
+      <rect x="140" y="0" width="68" height="20" rx="4" fill="#140f26" stroke="#3b2d63" stroke-width="1" />
+      <text x="174" y="13.5" text-anchor="middle" fill="#d8b4fe" font-family="'Consolas', monospace" font-size="10.5" font-weight="700">Python</text>
+
+      <rect x="218" y="0" width="68" height="20" rx="4" fill="#140f26" stroke="#3b2d63" stroke-width="1" />
+      <text x="252" y="13.5" text-anchor="middle" fill="#d8b4fe" font-family="'Consolas', monospace" font-size="10.5" font-weight="700">.NET 8</text>
+
+      <rect x="296" y="0" width="78" height="20" rx="4" fill="#140f26" stroke="#3b2d63" stroke-width="1" />
+      <text x="335" y="13.5" text-anchor="middle" fill="#d8b4fe" font-family="'Consolas', monospace" font-size="10.5" font-weight="700">Compose</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="896" height="236" rx="14" fill="none" stroke="#4c3575" stroke-width="1.5" />
+</svg>
